@@ -71,6 +71,6 @@ const CONFIG = {
 
   seo: {
     // PENDIENTE CLIENTE: dominio final para og:url y og:image (WhatsApp necesita URL absoluta)
-    dominio: "https://desingbanfield.vigolowebstudio.com",
+    dominio: "https://vigolomarketing-tech.github.io/Desingbanfield",
   },
 };
